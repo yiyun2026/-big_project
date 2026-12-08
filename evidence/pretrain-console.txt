@@ -1,0 +1,79 @@
+﻿pretrain step=100 train=1.9134 val=1.8138
+pretrain step=200 train=0.6771 val=0.7105
+pretrain step=300 train=0.3570 val=0.3337
+pretrain step=400 train=0.2467 val=0.2565
+pretrain step=500 train=0.2213 val=0.2253
+pretrain step=600 train=0.2110 val=0.2102
+pretrain step=700 train=0.2068 val=0.2032
+pretrain step=800 train=0.2026 val=0.1983
+pretrain step=900 train=0.1985 val=0.1996
+pretrain step=1000 train=0.2008 val=0.1930
+pretrain step=1100 train=0.1911 val=0.1987
+pretrain step=1200 train=0.1939 val=0.1949
+pretrain step=1300 train=0.1859 val=0.1940
+pretrain step=1400 train=0.1934 val=0.1946
+pretrain step=1500 train=0.1701 val=0.1972
+pretrain step=1600 train=0.1850 val=0.1920
+pretrain step=1700 train=0.1814 val=0.1818
+pretrain step=1800 train=0.1824 val=0.1818
+pretrain step=1900 train=0.1907 val=0.1755
+pretrain step=2000 train=0.1627 val=0.1716
+{
+  "stage": "pretrain",
+  "requested_steps": 2000,
+  "actual_steps": 2000,
+  "completed_requested_steps": true,
+  "status": "completed",
+  "stop_reason": "steps_completed",
+  "max_seconds": 3600.0,
+  "elapsed_seconds": 50.354135699999915,
+  "seed": 42,
+  "parameters": 845056,
+  "config": {
+    "name": "cpu",
+    "layers": 4,
+    "d_model": 128,
+    "heads": 4,
+    "ffn_dim": 512,
+    "context": 128,
+    "batch_size": 8,
+    "threads": 4,
+    "learning_rate": {
+      "pretrain": 0.0003,
+      "sft": 0.0002,
+      "dpo": 5e-05
+    },
+    "weight_decay": 0.01
+  },
+  "config_sha256": "3f87c99a3a747c86ce2b316ee18a9356253cdbadd949770a60d4d1581aa9ab2a",
+  "dataset_sha256": "0706a87f6c2dafce18385a4cc0f522b72c194bd2cd36ef5bf5f817f326b77725",
+  "tokenizer_sha256": "fe4484c0216e7f5db61bbfdbf8213c7970914a956335f80dbae7827163a1247d",
+  "source_checkpoint": null,
+  "initial_validation_loss": 5.646475102467399,
+  "final_validation_loss": 0.17155836363345148,
+  "best_validation_loss": 0.17155836363345148,
+  "best_step": 2000,
+  "selection_split": "val",
+  "selection_samples": 16,
+  "selection_metric": "token_cross_entropy",
+  "target_tokens_total": 747496,
+  "input_tokens_total": 946800,
+  "reference_frozen": false,
+  "reference_max_abs_change": null,
+  "reference_parameters_have_grad": null,
+  "beta": null,
+  "device": "cpu",
+  "dtype": "float32",
+  "threads": 4,
+  "num_workers": 0,
+  "files": [
+    "initial.pt",
+    "best.pt",
+    "last.pt",
+    "metrics.jsonl",
+    "summary.json",
+    "config.json",
+    "tokenizer.json",
+    "manifest.json"
+  ]
+}

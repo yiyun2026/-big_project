@@ -1,0 +1,19 @@
+﻿{
+  "python": "3.12.10",
+  "python_recommended": "3.12",
+  "python_3_12": true,
+  "platform": "Windows-11-10.0.26200-SP0",
+  "torch": "2.11.0+cpu",
+  "torch_required": "2.11.0",
+  "torch_version_matches": true,
+  "matplotlib": "3.9.2",
+  "matplotlib_required": "3.9.2",
+  "matplotlib_version_matches": true,
+  "device": "cpu",
+  "dtype": "torch.float32",
+  "threads": 4,
+  "interop_threads": 1,
+  "num_workers": 0,
+  "cuda_available_but_unused": false,
+  "note": "运行 benchmark 测量本机速度，再选择 cpu 或 small 配置。"
+}

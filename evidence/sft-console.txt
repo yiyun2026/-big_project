@@ -1,0 +1,72 @@
+﻿sft step=100 train=0.0008 val=0.0009
+sft step=200 train=0.0005 val=0.0006
+sft step=300 train=0.0003 val=0.0004
+sft step=400 train=0.0003 val=0.0003
+sft step=500 train=0.0002 val=0.0002
+sft step=600 train=0.0002 val=0.0002
+sft step=700 train=0.0001 val=0.0002
+sft step=800 train=0.0001 val=0.0001
+{
+  "stage": "sft",
+  "requested_steps": 800,
+  "actual_steps": 800,
+  "completed_requested_steps": true,
+  "status": "completed",
+  "stop_reason": "steps_completed",
+  "max_seconds": 1800.0,
+  "elapsed_seconds": 19.536342200000036,
+  "seed": 42,
+  "parameters": 845056,
+  "config": {
+    "name": "cpu",
+    "layers": 4,
+    "d_model": 128,
+    "heads": 4,
+    "ffn_dim": 512,
+    "context": 128,
+    "batch_size": 8,
+    "threads": 4,
+    "learning_rate": {
+      "pretrain": 0.0003,
+      "sft": 0.0002,
+      "dpo": 5e-05
+    },
+    "weight_decay": 0.01
+  },
+  "config_sha256": "3f87c99a3a747c86ce2b316ee18a9356253cdbadd949770a60d4d1581aa9ab2a",
+  "dataset_sha256": "0706a87f6c2dafce18385a4cc0f522b72c194bd2cd36ef5bf5f817f326b77725",
+  "tokenizer_sha256": "fe4484c0216e7f5db61bbfdbf8213c7970914a956335f80dbae7827163a1247d",
+  "source_checkpoint": {
+    "path": "C:\\Users\\Administrator\\aid-tiny-llm-2410311308\\runs\\pretrain\\best.pt",
+    "sha256": "964c5b0535ac9a0358fcc3fa89002874e848e90e5658e3b546f26af209eb4d94",
+    "stage": "pretrain",
+    "step": 2000
+  },
+  "initial_validation_loss": 0.49494802951812744,
+  "final_validation_loss": 0.00014985880261519924,
+  "best_validation_loss": 0.00014985880261519924,
+  "best_step": 800,
+  "selection_split": "val",
+  "selection_samples": 16,
+  "selection_metric": "token_cross_entropy",
+  "target_tokens_total": 156115,
+  "input_tokens_total": 306976,
+  "reference_frozen": false,
+  "reference_max_abs_change": null,
+  "reference_parameters_have_grad": null,
+  "beta": null,
+  "device": "cpu",
+  "dtype": "float32",
+  "threads": 4,
+  "num_workers": 0,
+  "files": [
+    "initial.pt",
+    "best.pt",
+    "last.pt",
+    "metrics.jsonl",
+    "summary.json",
+    "config.json",
+    "tokenizer.json",
+    "manifest.json"
+  ]
+}

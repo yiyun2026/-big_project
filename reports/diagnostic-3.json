@@ -1,0 +1,13 @@
+{
+  "checkpoint": "C:\\Users\\Administrator\\aid-tiny-llm-2410311308\\runs\\sft\\best.pt",
+  "stage": "sft",
+  "prompt": "问：杭州今天下雨，先去图书馆再去操场。有什么建议？\n答：",
+  "text": "建议：携带雨伞，注意防滑；到达操场后遵守秩序。",
+  "generated_tokens": 24,
+  "stopped_on_eos": true,
+  "prompt_unknown_tokens": 1,
+  "temperature": 0.0,
+  "top_k": 1,
+  "seed": 42,
+  "max_new_tokens": 48
+}

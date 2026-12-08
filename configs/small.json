@@ -1,0 +1,12 @@
+{
+  "name": "small",
+  "layers": 2,
+  "d_model": 64,
+  "heads": 4,
+  "ffn_dim": 256,
+  "context": 128,
+  "batch_size": 8,
+  "threads": 4,
+  "learning_rate": {"pretrain": 0.0003, "sft": 0.0002, "dpo": 0.00005},
+  "weight_decay": 0.01
+}

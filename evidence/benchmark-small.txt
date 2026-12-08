@@ -1,0 +1,31 @@
+﻿{
+  "config": {
+    "name": "small",
+    "layers": 2,
+    "d_model": 64,
+    "heads": 4,
+    "ffn_dim": 256,
+    "context": 128,
+    "batch_size": 8,
+    "threads": 4,
+    "learning_rate": {
+      "pretrain": 0.0003,
+      "sft": 0.0002,
+      "dpo": 5e-05
+    },
+    "weight_decay": 0.01
+  },
+  "parameters": 125952,
+  "warmup": 10,
+  "steps": 50,
+  "seconds": 0.8136134000014863,
+  "seconds_per_step": 0.016272268000029726,
+  "tokens_per_step": 1024,
+  "tokens_per_second": 62929.15038015164,
+  "pretrain_2000_steps_compute_seconds_estimate": 32.54453600005945,
+  "device": "cpu",
+  "dtype": "float32",
+  "threads": 4,
+  "num_workers": 0,
+  "scope": "full-context pretrain compute only; excludes evaluation/save; DPO also runs frozen reference"
+}

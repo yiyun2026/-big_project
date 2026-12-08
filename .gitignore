@@ -1,0 +1,17 @@
+# 虚拟环境与缓存
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# 运行时与离线安装（体积大且不可移植）
+.runtime/
+installers/
+wheelhouse/
+
+# 凭据
+.env
+*.key
+
+# 打包产物
+*.zip

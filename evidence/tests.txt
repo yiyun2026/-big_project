@@ -1,0 +1,33 @@
+﻿test_causal_mask_future_does_not_change_past (test_lab.LabTests.test_causal_mask_future_does_not_change_past)
+改写未来 token 后，过去位置 logits 必须完全不变。 ... ok
+test_checkpoint_roundtrip_and_identity_guards (test_lab.LabTests.test_checkpoint_roundtrip_and_identity_guards)
+保存/加载 logits 一致，错误配置或数据不能接续。 ... ok
+test_cli_subprocess_doctor_and_inspect (test_lab.LabTests.test_cli_subprocess_doctor_and_inspect)
+确认真实入口可在项目目录之外运行，并检查精确参数数量。 ... ok
+test_dpo_ln2_and_frozen_reference (test_lab.LabTests.test_dpo_ln2_and_frozen_reference)
+同源 policy/reference 初始为 ln2；梯度只流到 policy。 ... ok
+test_groups_vocabulary_encoding_and_equal_lengths (test_lab.LabTests.test_groups_vocabulary_encoding_and_equal_lengths)
+三阶段共用分组，词表恰好来自 train，所有材料都可编码。 ... ok
+test_nonfinite_training_saves_evidence_and_cli_fails (test_lab.LabTests.test_nonfinite_training_saves_evidence_and_cli_fails)
+注入训练 NaN，验证保存失败证据后 CLI 仍返回非零。 ... ok
+test_prepare_determinism_and_no_overwrite (test_lab.LabTests.test_prepare_determinism_and_no_overwrite)
+相同 seed 的清单字节稳定，不允许在原目录换数据。 ... ok
+test_pretrain_full_text_has_no_cross_split_duplicates (test_lab.LabTests.test_pretrain_full_text_has_no_cross_split_duplicates)
+每条短文保留完整组合，case 分组之外再检查全文交集。 ... ok
+test_response_logp_is_sum_and_excludes_prompt (test_lab.LabTests.test_response_logp_is_sum_and_excludes_prompt)
+序列 log probability 等于回答 CE 总和的相反数，绝非平均。 ... ok
+test_sft_shift_prompt_and_padding_mask (test_lab.LabTests.test_sft_shift_prompt_and_padding_mask)
+首个回答预测发生在 prompt 的最后一字；EOS 仍被监督。 ... ok
+test_tampered_dataset_detected (test_lab.LabTests.test_tampered_dataset_detected)
+材料字节改变后，清单摘要必须阻止误接实验。 ... ok
+test_time_limit_saves_zero_step_run (test_lab.LabTests.test_time_limit_saves_zero_step_run)
+极短时间预算不开始新步，但仍保存 initial/best/last 和 summary。 ... ok
+test_train_three_stages_evaluate_generate (test_lab.LabTests.test_train_three_stages_evaluate_generate)
+短三阶段产物齐全，评估和生成有限，并核验 frozen reference。 ... ok
+test_wrong_stage_and_oversize_answer_rejected (test_lab.LabTests.test_wrong_stage_and_oversize_answer_rejected)
+DPO 不得直接接 pretrain，问答不静默截断。 ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 10.965s
+
+OK

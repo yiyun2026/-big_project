@@ -1,0 +1,66 @@
+﻿dpo step=100 train=0.0125 val=0.0100
+dpo step=200 train=0.0009 val=0.0007
+{
+  "stage": "dpo",
+  "requested_steps": 200,
+  "actual_steps": 200,
+  "completed_requested_steps": true,
+  "status": "completed",
+  "stop_reason": "steps_completed",
+  "max_seconds": 1800.0,
+  "elapsed_seconds": 9.683892699999888,
+  "seed": 42,
+  "parameters": 845056,
+  "config": {
+    "name": "cpu",
+    "layers": 4,
+    "d_model": 128,
+    "heads": 4,
+    "ffn_dim": 512,
+    "context": 128,
+    "batch_size": 8,
+    "threads": 4,
+    "learning_rate": {
+      "pretrain": 0.0003,
+      "sft": 0.0002,
+      "dpo": 5e-05
+    },
+    "weight_decay": 0.01
+  },
+  "config_sha256": "3f87c99a3a747c86ce2b316ee18a9356253cdbadd949770a60d4d1581aa9ab2a",
+  "dataset_sha256": "0706a87f6c2dafce18385a4cc0f522b72c194bd2cd36ef5bf5f817f326b77725",
+  "tokenizer_sha256": "fe4484c0216e7f5db61bbfdbf8213c7970914a956335f80dbae7827163a1247d",
+  "source_checkpoint": {
+    "path": "C:\\Users\\Administrator\\aid-tiny-llm-2410311308\\runs\\sft\\best.pt",
+    "sha256": "ee59a77659650fee99b6b8eaefbbbf01ad420b80c3563d4a314bd8a8fe3c5107",
+    "stage": "sft",
+    "step": 800
+  },
+  "initial_validation_loss": 0.6931471824645996,
+  "final_validation_loss": 0.0006726274732500315,
+  "best_validation_loss": 0.0006726274732500315,
+  "best_step": 200,
+  "selection_split": "val",
+  "selection_samples": 16,
+  "selection_metric": "dpo_pair_loss",
+  "target_tokens_total": 77990,
+  "input_tokens_total": 153440,
+  "reference_frozen": true,
+  "reference_max_abs_change": 0.0,
+  "reference_parameters_have_grad": false,
+  "beta": 0.1,
+  "device": "cpu",
+  "dtype": "float32",
+  "threads": 4,
+  "num_workers": 0,
+  "files": [
+    "initial.pt",
+    "best.pt",
+    "last.pt",
+    "metrics.jsonl",
+    "summary.json",
+    "config.json",
+    "tokenizer.json",
+    "manifest.json"
+  ]
+}

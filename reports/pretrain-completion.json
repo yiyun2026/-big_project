@@ -1,0 +1,13 @@
+{
+  "checkpoint": "C:\\Users\\Administrator\\aid-tiny-llm-2410311308\\runs\\pretrain\\best.pt",
+  "stage": "pretrain",
+  "prompt": "杭州今天",
+  "text": "雾天，去操场。建议：减慢脚步，留意路口；到达操场后遵守秩序。",
+  "generated_tokens": 31,
+  "stopped_on_eos": true,
+  "prompt_unknown_tokens": 0,
+  "temperature": 0.8,
+  "top_k": 20,
+  "seed": 42,
+  "max_new_tokens": 48
+}

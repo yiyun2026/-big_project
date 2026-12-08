@@ -1,0 +1,2 @@
+# 单独使用官方 CPU index 安装本文件，具体命令见 README。
+torch==2.11.0

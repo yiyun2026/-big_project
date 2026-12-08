@@ -1,0 +1,32 @@
+训练进程峰值内存实测（Windows 工作集，单位 MiB）
+
+测量方式：在与训练相同的进程内后台每 20 毫秒采样一次
+GetProcessMemoryInfo(GetCurrentProcess()) 的 PeakWorkingSetSize，
+取整个运行期间的最大值，包含 torch 导入、数据加载、前向、反向与优化器状态。
+短步数与正式训练走同一配置与同一代码路径；
+峰值内存主要由参数、梯度、Adam 两组矩与激活决定，与步数基本无关。
+
+用例：预训练 60 步（cpu 档）
+  命令：python lab.py train --stage pretrain --config configs/cpu.json --steps 60 --out runs/memcheck-pretrain --max-seconds 300
+  退出码：0
+  峰值工作集：300.1 MiB
+
+用例：DPO 30 步（cpu 档，含冻结 reference）
+  命令：python lab.py train --stage dpo --config configs/cpu.json --init runs/sft/best.pt --steps 30 --beta 0.1 --out runs/memcheck-dpo --max-seconds 300
+  退出码：0
+  峰值工作集：328.3 MiB
+
+[
+  {
+    "case": "预训练 60 步（cpu 档）",
+    "exit_code": 0,
+    "peak_working_set_mib": 300.1,
+    "args": "train --stage pretrain --config configs/cpu.json --steps 60 --out runs/memcheck-pretrain --max-seconds 300"
+  },
+  {
+    "case": "DPO 30 步（cpu 档，含冻结 reference）",
+    "exit_code": 0,
+    "peak_working_set_mib": 328.3,
+    "args": "train --stage dpo --config configs/cpu.json --init runs/sft/best.pt --steps 30 --beta 0.1 --out runs/memcheck-dpo --max-seconds 300"
+  }
+]
